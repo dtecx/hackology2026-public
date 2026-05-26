@@ -1,0 +1,9 @@
+# Optional template for rare-class synthetic oversampling.
+# Replace names and paths after preparing a dataset you are allowed to publish/use.
+path: ../data/yolo_rare_synth
+train: images/train
+val: images/val
+names:
+  0: bottle
+  1: can
+  2: carton

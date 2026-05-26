@@ -1,0 +1,9 @@
+# Template YOLO data config for a user-provided COCO-to-YOLO export.
+# The original Hackology dataset and category names are intentionally not included.
+path: ../data/yolo_custom
+train: images/train
+val: images/val
+names:
+  0: bottle
+  1: can
+  2: carton

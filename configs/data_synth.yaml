@@ -1,0 +1,9 @@
+# Optional template for a synthetic training split supplied by the user.
+# Keep generated data under data/, which is ignored by git.
+path: ../data/yolo_synthetic
+train: images/train
+val: images/val
+names:
+  0: bottle
+  1: can
+  2: carton

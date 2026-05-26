@@ -1,0 +1,8 @@
+{
+  "main_model": {
+    "filename": "yolo11n.pt",
+    "host": "ultralytics",
+    "description": "Public demo fallback model. Competition-trained weights are intentionally not included.",
+    "sha256": null
+  }
+}

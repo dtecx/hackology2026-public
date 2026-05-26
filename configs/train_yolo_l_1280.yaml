@@ -1,0 +1,10 @@
+model: yolo11l.pt
+data: data/yolo_custom/data.yaml
+imgsz: 1280
+epochs: 80
+batch: -1
+device: 0
+workers: 8
+patience: 20
+project: runs
+name: yolo_large_real_1280

@@ -1,0 +1,9 @@
+# Optional template for a merged real/synthetic training split supplied by the user.
+# Competition data is not redistributed in this public repository.
+path: ../data/yolo_custom_synth
+train: images/train
+val: images/val
+names:
+  0: bottle
+  1: can
+  2: carton

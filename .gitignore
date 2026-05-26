@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.ruff_cache/
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+
+# Datasets and generated training artifacts
+/data/
+/task/
+/runs/
+*.cache
+
+# Model weights and inference outputs
+*.pt
+*.onnx
+*.engine
+predictions.json
+submissions/*.json
+!submissions/.gitkeep
+
+# Reports generated from private or local data
+reports/figures/
+reports/presentation_assets/
+reports/*.json
